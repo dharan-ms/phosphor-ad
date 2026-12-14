@@ -1,0 +1,4 @@
+{
+  "summary": "Built the PHOSPHOR CRT-dive landing page as a Vite + React + TypeScript app with GSAP ScrambleText, Lenis, three.js (GLB PC with live CRT canvas, floppy, coin), and Flickity poster carousel. Implemented loader, workshop hero with dive/return videos, about phosphor stage, sticky offer panels (desktop split + mobile bottom track), credits marquee, fixed chrome, and verified build plus browser flow through hero → dive → 3D section.",
+  "current_status": "PHOSPHOR React recreation is runnable via `npm run dev` (currently on http://127.0.0.1:5173/); production build succeeds. Core cinematic flow and 3D PC are working; further polish can refine screen mesh fit, mobile panel typography, and scroll/return edge cases."
+}
